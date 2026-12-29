@@ -1,42 +1,31 @@
-### Hi there 👋
+<div align="center">
 
-<!--
-**941307914/941307914** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi 👋, I'm Dexter
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=anuraghazra&count_private=true&show_icons=true&theme=vue-dark)](https://github.com/anuraghazra/github-readme-stats)
+**Cybersecurity Engineer · Offensive Security · Cloud & Kubernetes Security**
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=anuraghazra&repo=github-readme-stats)](https://github.com/anuraghazra/github-readme-stats)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dexter%20Huang-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dexter-huang-7ab1342b0/)
+[![Email](https://img.shields.io/badge/Email-dexterhzh%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:dexterhzh@gmail.com)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=anuraghazra)](https://github.com/anuraghazra/github-readme-stats)
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-
-<h1 align="center">Hi 👋, I'm HZHERRR😴</h1>
+</div>
 
 ---
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=941307914&count_private=true&show_icons=true&theme=vue-dark)](https://github.com/anuraghazra/github-readme-stats)
 
+### 👨‍💻 About Me
 
-- 🌱 I’m currently learning **NLP and Network Security**
+- 🛡️ **Cybersecurity Engineer** focused on offensive security, penetration testing, red teaming, and cloud-native / Kubernetes security.
+- ☸️ Building structured, open study guides and hands-on methodologies for security & infrastructure certifications (**CKA**, **OSEP**).
+- 📫 Reach me at **[dexterhzh@gmail.com](mailto:dexterhzh@gmail.com)** or connect on **[LinkedIn](https://www.linkedin.com/in/dexter-huang-7ab1342b0/)**.
 
-- 👨‍💻 All of my projects are available at [GitHub](https://github.com/941307914)
+### 📚 Featured Projects
 
-- 📫 How to reach me **hahnan@qq.com**
+| Project | Description | Live Site |
+| :--- | :--- | :--- |
+| **[cka-notes](https://github.com/HZHERRR/cka-notes)** | Bilingual (中文 / EN) 7-volume interactive visual GitBook covering 100% of the CNCF CKA syllabus | [hzherrr.github.io/cka-notes](https://hzherrr.github.io/cka-notes/) |
+| **[osep-notes](https://github.com/HZHERRR/osep-notes)** | Authorized lab OSEP methodology & red-team notes (VitePress) | [hzherrr.github.io/osep-notes](https://hzherrr.github.io/osep-notes/) |
 
-🕵️I divide my energy between the following skills：
+### 🔧 Core Focus Areas
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=941307914)](https://github.com/anuraghazra/github-readme-stats)
-
----
-🎉My Todoist Stats:⬇️
+- **Offensive Security & Red Teaming**: Active Directory, lateral movement, evasion methodology, authorized penetration testing
+- **Cloud-Native & Kubernetes Security**: Cluster hardening, RBAC, PKI/mTLS, Pod Security Standards, NetworkPolicies, CKA
+- **Security Engineering & Automation**: Python, Bash, Go, Linux internals, network security
