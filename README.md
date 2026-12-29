@@ -15,7 +15,7 @@
 
 I'm **Dexter**, a Cybersecurity Engineer dedicated to offensive security, cloud security, and building practical engineering knowledge bases.
 
-- 🏆 Here are the certifications that I hold: **xxx**
+- 🏆 Here are the certifications that I hold: **OSEP**, **OSCP**, **OSWE**, **CISP**, **CPTS**, **CDSA**, **CRTE**, **CKA**, **PNPT**
 - 📫 Reach me at **[dexterhzh@gmail.com](mailto:dexterhzh@gmail.com)** or connect on **[LinkedIn](https://www.linkedin.com/in/dexter-huang-7ab1342b0/)**.
 
 ### 📚 Featured Projects
